@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>CrashCat 3.0 · 暴走猫车</title><meta name="description" content="黑猫开战车，穿过拆车厂、雨夜高架和熔炉，去天台迎战雷冠天龙。"><meta name="theme-color" content="#130a22"><link rel="icon" href="./cat.svg"><link rel="preload" as="image" href="./cover.png"><link rel="stylesheet" href="./screen.css"><link rel="stylesheet" href="./letters.css"></head>
+<body data-state="home">
+<div id="cover"></div>
+<div id="shop"></div>
+<canvas id="world"></canvas><canvas id="fx"></canvas>
+<div id="zone"></div>
+<div id="hud">
+ <div id="vitals"><div id="status"><i class="icon" data-icon="cat"></i><b id="pilot"></b><strong id="hp"></strong></div><div id="health" class="meter"><i></i></div>
+ <div id="xp"><b id="level"></b><div id="scrap" class="meter"><i></i></div></div></div>
+ <div id="mission"></div><div id="stage"><div><b id="area"></b> <em id="clock"></em></div><div id="progress" class="meter"><i></i></div></div>
+ <div id="tally"><b id="pts"></b><span><i class="icon" data-icon="skull"></i> <em id="kills"></em></span></div>
+ <div id="combo"><big id="hits"></big><span>连爆</span><div class="meter" id="timer"><i></i></div></div>
+ <div id="speed"><div id="dash"></div><small><kbd>空格</kbd> 冲撞</small></div>
+ <div id="boost"><div id="fuel" class="meter"><i></i></div><span><kbd>E</kbd> 暴走</span><b id="amount"></b></div>
+ <div id="tip"></div><div id="banner"><b></b><span></span></div>
+</div>
+<div id="touch"><div id="stick"><i></i></div><button id="zap">暴走</button><button id="slam">冲撞</button></div>
+<div id="panel"></div>
+<div id="tools"></div>
+<div id="dialog" hidden></div><div id="notice" role="status"></div>
+<div id="rotate"><i class="icon" data-icon="rotate"></i>横过来，准备发车！</div>
+<script src="./crashcat.js"></script></body></html>
